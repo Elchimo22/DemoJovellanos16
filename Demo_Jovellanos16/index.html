@@ -1,0 +1,513 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jovellanos 16 — Bar de Tapas en Almería</title>
+  <meta name="description" content="Bar de tapas españolas en Almería: madera, platos innovadores y terraza. Reserva mesa o escribe por WhatsApp." />
+  <meta name="theme-color" content="#0b0b0c" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Jovellanos 16 — Bar de Tapas en Almería" />
+  <meta property="og:description" content="Tapas españolas con toque innovador, detalles de madera y terraza. Reserva mesa." />
+  <meta property="og:type" content="website" />
+
+  <!-- CSS externo -->
+  <link rel="stylesheet" href="./css/style.css" />
+
+  <!-- LocalBusiness schema -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"BarOrPub",
+    "name":"Jovellanos 16",
+    "address":{
+      "@type":"PostalAddress",
+      "streetAddress":"Calle Jovellanos 16",
+      "addressLocality":"Almería",
+      "addressCountry":"ES"
+    },
+    "telephone":"+34634127125",
+    "openingHours":["Mo-Su 13:00-16:00", "Mo-Su 20:00-23:00"]
+  }
+  </script>
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="topbar">
+    <div class="wrap">
+      <div class="nav">
+        <a class="brand" href="#inicio" aria-label="Ir al inicio">
+          <span class="logo" aria-hidden="true"></span>
+          <div>
+            <div>Jovellanos 16</div>
+            <small>Bar de tapas · Almería</small>
+          </div>
+        </a>
+
+        <nav class="menu" aria-label="Navegación principal">
+          <a href="#tapas">Tapas</a>
+          <a href="#terraza">Terraza</a>
+          <a href="#galeria">Galería</a>
+          <a href="#reservas">Reservas</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+
+        <div class="actions">
+          <span class="pill" title="Estado del local">
+            <span id="statusDot" class="dot" aria-hidden="true"></span>
+            <span id="statusText">Comprobando horario…</span>
+          </span>
+
+          <button class="btn burger" id="burger" aria-expanded="false" aria-controls="mobilePanel">
+            ☰
+          </button>
+
+          <a class="btn ghost" href="tel:+34634127125" aria-label="Llamar">📞 Llamar</a>
+          <a class="btn primary" href="https://wa.me/34634127125?text=Hola%20Jovellanos%2016%2C%20quiero%20reservar%20mesa." aria-label="WhatsApp">
+            💬 WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <div id="mobilePanel" class="mobilePanel" hidden>
+        <a href="#tapas">Tapas</a>
+        <a href="#terraza">Terraza</a>
+        <a href="#galeria">Galería</a>
+        <a href="#reservas">Reservas</a>
+        <a href="#contacto">Contacto</a>
+        <div class="mobileActions">
+          <a class="btn" href="tel:+34634127125">📞 Llamar</a>
+          <a class="btn primary" href="https://wa.me/34634127125?text=Hola%20Jovellanos%2016%2C%20quiero%20reservar%20mesa.">💬 WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main id="inicio" class="hero">
+    <div class="wrap">
+      <div class="heroGrid">
+        <div class="card heroLeft">
+          <div class="kicker">
+            <span class="pill"><span class="dot open"></span> Tapas con toque innovador</span>
+            <span class="pill">🍷 Terraza</span>
+            <span class="pill">🪵 Detalles de madera</span>
+          </div>
+
+          <h1>Tapas españolas<br/>con alma urbana.</h1>
+          <p class="lead">
+            En <b>Jovellanos 16</b> hacemos lo de siempre… pero mejor: producto, creatividad y un ambiente cálido para venir
+            a picar, cenar o alargar la sobremesa en terraza.
+          </p>
+
+          <div class="ctaRow">
+            <a class="btn primary" href="#reservas">📅 Reservar mesa</a>
+            <a class="btn" href="https://wa.me/34634127125?text=Hola%20Jovellanos%2016%2C%20quiero%20reservar%20mesa%20para%20hoy." target="_blank" rel="noopener">
+              💬 Reservar por WhatsApp
+            </a>
+            <a class="btn ghost" href="#tapas">Ver tapas</a>
+          </div>
+
+          <div class="metaRow">
+            <div class="meta">
+              <div class="icon">📍</div>
+              <div>
+                <strong>Almería</strong>
+                <span>Calle Jovellanos 16</span>
+              </div>
+            </div>
+            <div class="meta">
+              <div class="icon">🕒</div>
+              <div>
+                <strong>Horario</strong>
+                <span>13:00–16:00 · 20:00–23:00</span>
+              </div>
+            </div>
+            <div class="meta">
+              <div class="icon">☎️</div>
+              <div>
+                <strong>Reservas</strong>
+                <span>+34 634 127 125</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card heroRight" aria-label="Imagen del local (temporal)">
+          <div class="img" role="img" aria-label="Imagen temporal de bar de tapas"></div>
+          <div class="badgeStack" aria-hidden="true">
+            <div class="badge">✨ <em>“Top”</em> tapas de autor</div>
+            <div class="badge">🌿 Terraza cómoda</div>
+            <div class="badge">🔥 Cocina al momento</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Value props -->
+  <section id="terraza">
+    <div class="wrap">
+      <div class="sectionHead">
+        <div>
+          <h2>Un bar sencillo, pero con personalidad</h2>
+          <p>Detalles de madera, iluminación cálida y un punto urbano para que cada visita se sienta especial.</p>
+        </div>
+        <span class="pill">Ideal para: afterwork · pareja · amigos</span>
+      </div>
+
+      <div class="grid3">
+        <div class="tile">
+          <div class="mini">
+            <div class="icon">🪵</div>
+            <div>
+              <h3>Ambiente cálido</h3>
+              <p>Texturas, madera y un look moderno que apetece repetir.</p>
+            </div>
+          </div>
+          <div class="chipRow">
+            <span class="chip">Diseño <b>urbano</b></span>
+            <span class="chip">Luz <b>agradable</b></span>
+          </div>
+        </div>
+
+        <div class="tile">
+          <div class="mini">
+            <div class="icon">🍤</div>
+            <div>
+              <h3>Tapas innovadoras</h3>
+              <p>Clásicos con giro: sabor de siempre con presentación de ahora.</p>
+            </div>
+          </div>
+          <div class="chipRow">
+            <span class="chip">Producto <b>cuidado</b></span>
+            <span class="chip">Toque <b>creativo</b></span>
+          </div>
+        </div>
+
+        <div class="tile">
+          <div class="mini">
+            <div class="icon">🌿</div>
+            <div>
+              <h3>Terraza</h3>
+              <p>Para el vermut, la sobremesa o una cena tranquila al aire libre.</p>
+            </div>
+          </div>
+          <div class="chipRow">
+            <span class="chip">Perfecto en <b>tardes</b></span>
+            <span class="chip">Plan <b>relax</b></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tapas -->
+  <section id="tapas">
+    <div class="wrap">
+      <div class="sectionHead">
+        <div>
+          <h2>Tapas estrella (ejemplo)</h2>
+          <p>Contenido editable: aquí puedes poner 6–10 tapas reales, con foto, alérgenos y precios.</p>
+        </div>
+        <span class="pill">*Fotos temporales en la demo</span>
+      </div>
+
+      <div class="grid3">
+        <article class="tile tapas">
+          <div class="top">
+            <div>
+              <h3>Bravas “J16”</h3>
+              <p>Salsa casera con punto ahumado.</p>
+              <small>Vegetariano · 🌶️ medio</small>
+            </div>
+            <div class="price">Desde 4,50€</div>
+          </div>
+          <div class="photo" style="background-image:url('https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?auto=format&fit=crop&w=1400&q=80');"></div>
+        </article>
+
+        <article class="tile tapas">
+          <div class="top">
+            <div>
+              <h3>Tosta de atún & cítricos</h3>
+              <p>Fresco, crujiente y muy “de barra”.</p>
+              <small>Pescado · sin complicaciones</small>
+            </div>
+            <div class="price">Desde 6,00€</div>
+          </div>
+          <div class="photo" style="background-image:url('https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=1400&q=80');"></div>
+        </article>
+
+        <article class="tile tapas">
+          <div class="top">
+            <div>
+              <h3>Costilla melosa</h3>
+              <p>Cocción lenta, acabado a la plancha.</p>
+              <small>Carne · 🔥 recomendado</small>
+            </div>
+            <div class="price">Desde 8,50€</div>
+          </div>
+          <div class="photo" style="background-image:url('https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1400&q=80');"></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="galeria">
+    <div class="wrap">
+      <div class="sectionHead">
+        <div>
+          <h2>Galería</h2>
+          <p>Imágenes temporales para que la demo se vea profesional. Luego se sustituyen por fotos reales del local/platos.</p>
+        </div>
+        <a class="btn" href="#reservas">📅 Reservar</a>
+      </div>
+
+      <div class="gallery" aria-label="Galería de imágenes temporales">
+        <div class="g big g1"><span>Barra & ambiente</span></div>
+        <div class="g g2"><span>Tapas</span></div>
+        <div class="g g3"><span>Terraza</span></div>
+        <div class="g g4"><span>Detalle madera</span></div>
+        <div class="g g5"><span>Plato de autor</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking + Reviews + FAQ -->
+  <section id="reservas">
+    <div class="wrap">
+      <div class="sectionHead">
+        <div>
+          <h2>Reservas</h2>
+          <p>Formulario rápido (demo) + botón directo a WhatsApp.</p>
+        </div>
+        <span class="pill">WhatsApp: +34 634 127 125</span>
+      </div>
+
+      <div class="grid2">
+        <div class="tile bookingCard">
+          <form id="bookingForm">
+            <div class="row">
+              <div>
+                <label for="name">Nombre</label>
+                <input id="name" name="name" placeholder="Ej. Marta" required />
+              </div>
+              <div>
+                <label for="phone">Teléfono</label>
+                <input id="phone" name="phone" inputmode="tel" placeholder="Ej. 600 000 000" required />
+              </div>
+            </div>
+
+            <div class="row">
+              <div>
+                <label for="date">Día</label>
+                <input id="date" name="date" type="date" required />
+              </div>
+              <div>
+                <label for="time">Hora</label>
+                <select id="time" name="time" required>
+                  <option value="">Selecciona…</option>
+                  <option>13:00</option><option>13:30</option><option>14:00</option><option>14:30</option><option>15:00</option><option>15:30</option>
+                  <option>20:00</option><option>20:30</option><option>21:00</option><option>21:30</option><option>22:00</option><option>22:30</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="row">
+              <div>
+                <label for="people">Personas</label>
+                <select id="people" name="people" required>
+                  <option value="">Selecciona…</option>
+                  <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7+</option>
+                </select>
+              </div>
+              <div>
+                <label for="area">Preferencia</label>
+                <select id="area" name="area" required>
+                  <option value="">Selecciona…</option>
+                  <option>Sala</option>
+                  <option>Terraza</option>
+                  <option>Indiferente</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="notes">Notas (opcional)</label>
+              <textarea id="notes" name="notes" placeholder="Trona, alergias, celebración…"></textarea>
+              <div class="hint">Demo: al enviar, se prepara un mensaje listo para WhatsApp.</div>
+            </div>
+
+            <button class="btn primary" type="submit">✅ Enviar solicitud</button>
+            <a class="btn" href="https://wa.me/34634127125?text=Hola%20Jovellanos%2016%2C%20quiero%20reservar%20mesa." target="_blank" rel="noopener">
+              💬 Reservar por WhatsApp
+            </a>
+          </form>
+        </div>
+
+        <div class="tile">
+          <div class="sectionHead" style="margin-bottom:10px;">
+            <div>
+              <h2 style="font-size:22px; margin:0;">Lo que dice la gente</h2>
+              <p style="margin-top:6px;">Reseñas de ejemplo para demo.</p>
+            </div>
+          </div>
+
+          <div class="grid2" style="grid-template-columns:1fr; gap:10px;">
+            <div class="review">
+              <div class="stars">★★★★★</div>
+              <p>“Tapas originales y buen ambiente. La terraza es un puntazo.”</p>
+              <small>— Cliente (demo)</small>
+            </div>
+            <div class="review">
+              <div class="stars">★★★★★</div>
+              <p>“Servicio rápido y platos con mucha personalidad. Volvemos seguro.”</p>
+              <small>— Cliente (demo)</small>
+            </div>
+            <div class="review">
+              <div class="stars">★★★★☆</div>
+              <p>“Muy buen sitio para cenar con amigos. Recomendable reservar.”</p>
+              <small>— Cliente (demo)</small>
+            </div>
+          </div>
+
+          <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap;">
+            <span class="pill">⭐ 4,7/5 (ejemplo)</span>
+            <span class="pill">🍷 Tapas & vinos</span>
+            <span class="pill">🕒 Dos turnos: mediodía y noche</span>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top:14px;">
+        <div class="sectionHead">
+          <div>
+            <h2>Preguntas frecuentes</h2>
+            <p>Texto editable. Reduce dudas y aumenta reservas.</p>
+          </div>
+        </div>
+
+        <div class="grid2">
+          <details>
+            <summary>¿Se puede reservar por WhatsApp?</summary>
+            <p>Sí. Pulsa “WhatsApp” y te contestamos para confirmar disponibilidad.</p>
+          </details>
+          <details>
+            <summary>¿Tenéis terraza?</summary>
+            <p>Sí, y puedes indicarlo en la reserva (Terraza / Sala / Indiferente).</p>
+          </details>
+          <details>
+            <summary>¿Cuál es el horario?</summary>
+            <p>13:00–16:00 y 20:00–23:00.</p>
+          </details>
+          <details>
+            <summary>¿Se pueden indicar alergias o notas?</summary>
+            <p>Claro. Añádelas en “Notas” al reservar.</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contacto">
+    <div class="wrap">
+      <div class="sectionHead">
+        <div>
+          <h2>Contacto y ubicación</h2>
+          <p>Todo lo que el cliente necesita para llegar y reservar sin fricción.</p>
+        </div>
+        <div class="ctaRow">
+          <a class="btn" href="tel:+34634127125">📞 Llamar</a>
+          <a class="btn primary" href="https://wa.me/34634127125?text=Hola%20Jovellanos%2016%2C%20me%20gustar%C3%ADa%20reservar." target="_blank" rel="noopener">💬 WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="grid2">
+        <div class="tile">
+          <h3 style="margin:0 0 10px;">Datos</h3>
+          <p style="margin:0; color:var(--muted); font-weight:650;">
+            <strong style="color:var(--text);">Jovellanos 16</strong><br/>
+            Calle Jovellanos 16, Almería<br/>
+            Tel: <a href="tel:+34634127125">+34 634 127 125</a><br/>
+            Email: <span title="En demo no se valida el formato">jovellanos.mail</span><br/>
+            Horario: 13:00–16:00 · 20:00–23:00
+          </p>
+
+          <div class="chipRow" style="margin-top:14px;">
+            <a class="chip" href="#reservas">📅 Reservar</a>
+            <a class="chip" href="https://wa.me/34634127125?text=Hola%20Jovellanos%2016%2C%20%C2%BFten%C3%A9is%20mesa%20para%20hoy%3F" target="_blank" rel="noopener">💬 Consultar</a>
+            <a class="chip" href="tel:+34634127125">📞 Llamar</a>
+          </div>
+        </div>
+
+        <div class="tile" style="padding:0; overflow:hidden;">
+          <iframe
+            title="Mapa Jovellanos 16, Almería"
+            width="100%" height="360" style="border:0; display:block;"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Calle%20Jovellanos%2016%20Almer%C3%ADa&output=embed">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="wrap">
+      <div class="footerGrid">
+        <div>
+          <div class="brand" style="margin-bottom:10px;">
+            <span class="logo" aria-hidden="true"></span>
+            <div>
+              <div><strong>Jovellanos 16</strong></div>
+              <small>Tapas · Almería</small>
+            </div>
+          </div>
+          <p class="fine">
+            Demo web (HTML/CSS/JS) para presentar al local. Imágenes temporales y textos editables.
+          </p>
+        </div>
+
+        <div>
+          <div class="fine"><strong>Accesos rápidos</strong></div>
+          <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:10px;">
+            <a class="btn" href="#tapas">🍤 Tapas</a>
+            <a class="btn" href="#galeria">🖼️ Galería</a>
+            <a class="btn primary" href="#reservas">📅 Reservar</a>
+          </div>
+          <p class="fine" style="margin-top:12px;">
+            © <span id="year"></span> Jovellanos 16 · Calle Jovellanos 16, Almería
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating buttons -->
+  <div class="floatCta" aria-label="Accesos rápidos flotantes">
+    <a class="fab" href="tel:+34634127125" aria-label="Llamar">📞</a>
+    <a class="fab primary" href="https://wa.me/34634127125?text=Hola%20Jovellanos%2016%2C%20quiero%20reservar%20mesa." target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+    <button class="fab" id="toTop" aria-label="Volver arriba">⬆️</button>
+  </div>
+
+  <!-- Modal -->
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modalCard">
+      <h3 id="modalTitle">¡Listo!</h3>
+      <p id="modalText">Hemos preparado tu mensaje para WhatsApp.</p>
+      <div class="bar">
+        <button class="btn" id="closeModal">Cerrar</button>
+        <a class="btn primary" id="openWhatsApp" href="#" target="_blank" rel="noopener">Abrir WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- JS externo -->
+  <script src="./js/app.js"></script>
+</body>
+</html>
